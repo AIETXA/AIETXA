@@ -43,7 +43,7 @@ Proyecto de desarrollo web con JavaScript, HTML y CSS.
 ## 🌱 Actualmente
 
 - Consolidando mis conocimientos de React y desarrollo Full Stack.
-- Ampliando mi formación en inteligencia artificial.
+- Ampliando mi formación en marketing digital e inteligencia artificial.
 - Mejorando la calidad, documentación y testing de mis proyectos.
 - Buscando mi primera oportunidad profesional en tecnología.
 
