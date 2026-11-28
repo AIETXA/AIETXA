@@ -20,7 +20,7 @@ Actualmente continúo ampliando mis conocimientos mediante formación en agentes
 
 ## 🚀 Proyectos destacados
 
-### Aplicación de pronósticos deportivos
+### Aplicación de apuesta deportiva tradicional del Bar Monte.
 Proyecto organizado en frontend y backend.
 
 [Frontend](https://github.com/AIETXA/front-porra) | [Backend](https://github.com/AIETXA/back-porra)
